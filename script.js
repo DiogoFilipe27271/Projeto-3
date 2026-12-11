@@ -4,18 +4,15 @@ let soma = 0;
 let anterior = 0;
 
 function lancarDado() {
-  // Math.random() dá um valor entre 0 e 0,999...; vezes 6 fica entre 0 e 5,999...
-  // Math.floor() tira as casas decimais (0 a 5) e o + 1 passa para 1 a 6.
+  
   let numero = Math.floor(Math.random() * 6) + 1;
 
   feitos++;
   restantes--;
   soma = soma + numero;
 
-  // Média arredondada a uma casa decimal.
   let media = Math.round(soma / feitos * 10) / 10;
 
-  // Um número é par quando o resto da divisão por 2 é 0.
   let parImpar = "Ímpar";
   if (numero % 2 == 0) {
     parImpar = "Par";
