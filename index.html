@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulador de dado</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Simulador de dado</h1>
+    <p>Carrega no botão para lançar um dado de 6 faces. Tens 10 lançamentos.</p>
+  </header>
+
+  <main>
+    <div id="dado" class="dado" aria-live="polite">?</div>
+    <p id="mensagem" class="mensagem">Ainda não lançaste o dado.</p>
+
+    <div class="botoes">
+      <button id="botaoLancar" type="button" onclick="lancarDado()">Lançar o dado</button>
+      <button id="botaoRecomecar" type="button" class="secundario" onclick="recomecar()">Recomeçar</button>
+    </div>
+
+    <section class="resultados">
+      <h2>Resultados</h2>
+      <p>Lançamentos feitos: <strong id="feitos">0</strong></p>
+      <p>Lançamentos restantes: <strong id="restantes">10</strong></p>
+      <p>Soma dos números: <strong id="soma">0</strong></p>
+      <p>Média: <strong id="media">0</strong></p>
+      <p>Diferença para o lançamento anterior: <strong id="diferenca">-</strong></p>
+      <p>Par ou ímpar: <strong id="parImpar">-</strong></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto 3: Operadores Aritméticos e Objeto Math</p>
+  </footer>
+</body>
+</html>
